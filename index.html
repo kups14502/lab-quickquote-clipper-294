@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickQuote Clipper - save and organize webpage highlights</title>
+<meta name="description" content="QuickQuote Clipper is a browser extension that saves and organizes text highlights from any webpage, built for students, researchers, and writers.">
+<link rel="stylesheet" href="style.css">
+<script src="vl-config.js"></script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>QuickQuote Clipper</h1>
+    <p class="tagline">Select text on any page, right-click, and save the quote. Build a clean, organized research trail without leaving your browser.</p>
+    <!-- Replace href with the real Chrome Web Store listing URL once it is published -->
+    <a class="btn btn-primary" href="#" id="install-link">Add to Chrome</a>
+    <a class="btn btn-secondary" href="#pricing">See pricing</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Built for anyone who collects quotes</h2>
+    <ul class="features">
+      <li>
+        <h3>One right-click to save</h3>
+        <p>Highlight text on any webpage and save it instantly. No copy-paste, no switching tabs.</p>
+      </li>
+      <li>
+        <h3>Source stays attached</h3>
+        <p>Every saved quote keeps a link back to the page it came from, so citing it later is easy.</p>
+      </li>
+      <li>
+        <h3>Search your quotes</h3>
+        <p>Find a quote again in seconds instead of scrolling through old tabs and notes.</p>
+      </li>
+      <li>
+        <h3>Organize into folders</h3>
+        <p>Group quotes by paper, project, or topic so your research stays tidy.</p>
+      </li>
+      <li>
+        <h3>Export anytime</h3>
+        <p>Export your quotes to a Markdown file for your notes, outline, or bibliography.</p>
+      </li>
+      <li>
+        <h3>Private by default</h3>
+        <p>Everything is stored only in your browser. Nothing is uploaded anywhere.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <div class="pricing">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">$0</p>
+        <p>Unlimited clipping. View, copy, and delete your saved quotes.</p>
+      </div>
+      <div class="plan">
+        <h3>Unlocked</h3>
+        <p class="price">One-time payment</p>
+        <p>Everything in Free, plus search, folders, and Markdown export. Pay once, keep it forever.</p>
+        <div id="buy-box"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p id="privacy-note">Privacy: QuickQuote Clipper stores your saved quotes only in your own browser. This site uses no tracking beyond the optional visit counter shown here when enabled, and does not collect personal information.</p>
+    <p>&copy; <span id="year"></span> QuickQuote Clipper</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  if (window.VL && window.VL.payUrl) {
+    var buyBox = document.getElementById("buy-box");
+    var buyLink = document.createElement("a");
+    buyLink.className = "btn btn-primary";
+    buyLink.href = window.VL.payUrl;
+    buyLink.textContent = "Unlock now";
+    buyBox.appendChild(buyLink);
+  }
+
+  if (window.VL && window.VL.adsenseClient) {
+    var ad = document.createElement("script");
+    ad.async = true;
+    ad.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + window.VL.adsenseClient;
+    ad.crossOrigin = "anonymous";
+    document.head.appendChild(ad);
+  }
+
+  if (window.VL && window.VL.analyticsCode) {
+    var gc = document.createElement("script");
+    gc.async = true;
+    gc.setAttribute("data-goatcounter", "https://" + window.VL.analyticsCode + ".goatcounter.com/count");
+    gc.src = "https://gc.zgo.at/count.js";
+    document.body.appendChild(gc);
+  }
+</script>
+
+</body>
+</html>

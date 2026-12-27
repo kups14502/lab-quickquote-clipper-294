@@ -1,1 +1,1 @@
-window.VL = {"payUrl":"https://ko-fi.com/venturelabshop","adsenseClient":"","analyticsCode":"venturelabshop"}
+window.VL = {"payUrl":"","adsenseClient":"","analyticsCode":"venturelabshop"}
